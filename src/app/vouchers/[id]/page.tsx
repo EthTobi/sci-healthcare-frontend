@@ -1,6 +1,7 @@
 'use client';
 
 import { DetailLink } from '@/components/DetailLink';
+import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { use, useEffect, useState } from 'react';
 
@@ -464,7 +465,12 @@ export default function VoucherPage({
             </Field>
           )}
           {v.receipt && (
-            <Field label={t('voucher.careReceipt')}>{t('voucher.minted')} {formatDate(v.receipt.settledAt, locale)}</Field>
+            <Field label={t('voucher.careReceipt')}>
+              {t('voucher.minted')} {formatDate(v.receipt.settledAt, locale)}{' '}
+              <Link href={`/vouchers/${v.id}/receipt`} className="underline">
+                {t('receiptView.view')}
+              </Link>
+            </Field>
           )}
           <div className="space-y-4 print:hidden">
             <Field label={t('voucher.patientReference')}>
