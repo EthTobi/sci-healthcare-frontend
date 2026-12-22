@@ -601,5 +601,29 @@
     "updatedAt": "Iliorodheshwa mara ya mwisho",
     "loadingError": "Imeshindwa kupakia data ya utawala. Kielezo kinaweza kuwa hakipatikani.",
     "contract": "Mkataba"
+  },
+  "offlineQueue": {
+    "title": "Inasubiri kutumwa",
+    "note": "Madai haya yalisainiwa kwenye kifaa hiki na yatatumwa kiotomatiki mtandao ukirudi.",
+    "voucher": "Vocha #{id}",
+    "queuedStatus": "Kwenye foleni",
+    "submitting": "Inatumwa…",
+    "failed": "Haikutumwa: {error}",
+    "validUntil": "Halali hadi {time}",
+    "submitNow": "Tuma sasa",
+    "discard": "Futa",
+    "expiredTitle": "Dai la kwenye foleni limefutwa",
+    "expired": "Dai moja kwenye foleni lilimaliza muda kabla ya kutumwa, kwa hiyo limefutwa. Hakuna kilichotumwa kwa kliniki; dai vocha tena ikiwa mgonjwa bado yupo dawatini.",
+    "queuedToast": "Imehifadhiwa kwenye kifaa hiki. Dai litatumwa mtandao ukirudi.",
+    "failedStatus": "Imeshindikana",
+    "submittedStatus": "Imetumwa",
+    "submittedTitle": "Zilizotumwa katika kipindi hiki",
+    "sync": {
+      "synced": "Madai yote yametumwa",
+      "waiting": "{count} zinasubiri kutumwa",
+      "syncing": "Inatumwa…",
+      "offline": "Nje ya mtandao",
+      "attention": "{count} zinahitaji uangalizi"
+    }
   }
 }

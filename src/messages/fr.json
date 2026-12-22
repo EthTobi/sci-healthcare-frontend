@@ -604,5 +604,29 @@
     "updatedAt": "Dernière indexation",
     "loadingError": "Impossible de charger les données de gouvernance. L'indexeur est peut-être indisponible.",
     "contract": "Contrat"
+  },
+  "offlineQueue": {
+    "title": "En attente d'envoi",
+    "note": "Ces demandes ont été signées sur cet appareil et seront envoyées automatiquement au retour de la connexion.",
+    "voucher": "Bon n° {id}",
+    "queuedStatus": "En file d'attente",
+    "submitting": "Envoi en cours…",
+    "failed": "Non envoyé : {error}",
+    "validUntil": "Valable jusqu'au {time}",
+    "submitNow": "Envoyer maintenant",
+    "discard": "Supprimer",
+    "expiredTitle": "Demande en file supprimée",
+    "expired": "Une demande en file a expiré avant d'avoir pu être envoyée et a donc été supprimée. Rien n'a été transmis à la clinique ; réclamez de nouveau le bon si le patient est encore au guichet.",
+    "queuedToast": "Enregistré sur cet appareil. La demande sera envoyée au retour de la connexion.",
+    "failedStatus": "Échec",
+    "submittedStatus": "Envoyé",
+    "submittedTitle": "Envoyées pendant cette session",
+    "sync": {
+      "synced": "Toutes les demandes sont envoyées",
+      "waiting": "{count} en attente d'envoi",
+      "syncing": "Envoi en cours…",
+      "offline": "Hors ligne",
+      "attention": "{count} à vérifier"
+    }
   }
 }

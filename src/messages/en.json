@@ -750,5 +750,29 @@
     "updatedAt": "Last indexed",
     "loadingError": "Could not load governance data. The indexer may be unavailable.",
     "contract": "Contract"
+  },
+  "offlineQueue": {
+    "title": "Waiting to submit",
+    "note": "These claims were signed on this device and will be submitted automatically when the connection returns.",
+    "voucher": "Voucher #{id}",
+    "queuedStatus": "Queued",
+    "submitting": "Submitting…",
+    "failed": "Not submitted: {error}",
+    "validUntil": "Valid until {time}",
+    "submitNow": "Submit now",
+    "discard": "Discard",
+    "expiredTitle": "Queued claim discarded",
+    "expired": "A queued claim expired before it could be submitted, so it was discarded. Nothing was sent to the clinic; claim the voucher again if the patient is still at the desk.",
+    "queuedToast": "Saved on this device. The claim will be submitted when the connection returns.",
+    "failedStatus": "Failed",
+    "submittedStatus": "Submitted",
+    "submittedTitle": "Submitted this session",
+    "sync": {
+      "synced": "All claims submitted",
+      "waiting": "{count} waiting to submit",
+      "syncing": "Submitting…",
+      "offline": "Offline",
+      "attention": "{count} need attention"
+    }
   }
 }
