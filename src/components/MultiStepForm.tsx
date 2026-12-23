@@ -10,7 +10,7 @@ export type FormStep = {
   title: string;
   content: ReactNode;
   /** Return an error message to block Next, or null when the step is valid. */
-  validate?: () => string | null;
+  validate?: (() => string | null) | undefined;
 };
 
 /**
@@ -33,7 +33,8 @@ export function MultiStepForm({
   const [index, setIndex] = useState(0);
   const [error, setError] = useState<string | null>(null);
   const errorId = useId();
-  const step = steps[index];
+  // `index` only moves between existing steps.
+  const step = steps[index]!;
   const last = index === steps.length - 1;
 
   function next() {
@@ -59,6 +60,7 @@ export function MultiStepForm({
     >
       <div
         role="progressbar"
+        aria-label={step.title}
         aria-valuemin={1}
         aria-valuemax={steps.length}
         aria-valuenow={index + 1}
